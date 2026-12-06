@@ -34,8 +34,22 @@ blender-cam-controller/
 │   ├── japanese_kitchen_whitebox.blend  # 日式厨房白模演示场景（含粉/蓝人物与三组机位）
 │   └── build_kitchen_scene.py           # 场景白模程序化生成脚本
 └── docs/
-    └── images/                    # 示例场景渲染预览图
+    └── images/                    # 手机操作界面截图与示例场景渲染预览图
 ```
+
+---
+
+## 操作界面展示
+
+在 iPhone Safari 打开本地 HTTPS 地址后，Blender 3D 视口画面会实时回传为全屏取景背景，叠加半透明 HUD 控制组件：
+
+| 横屏电影取景模式（推荐握持） | 竖屏模式 |
+| :---: | :---: |
+| <img src="docs/images/ui_mobile_landscape.png" alt="iPhone Safari 横屏实时取景与操控界面" width="560" /> | <img src="docs/images/ui_mobile_portrait.png" alt="iPhone Safari 竖屏界面" width="200" /> |
+
+- **顶部状态栏与快捷键**：显示延迟与实时推流帧率（如 `1ms · 12fps`）、画质切换（`384p` / `512p` / `640p`）、机位切换，以及 **实时画面 / 启用陀螺仪 / 视角回中 / 录制 / 重置机位** 按钮。
+- **双侧竖向滑杆**：左侧控制相机 **升降高度**（松手自动回中归零），右侧实时调节 **镜头焦距**（`14mm ~ 85mm`）。
+- **双触控摇杆**：左摇杆控制 **前后推拉与左右平移**，右摇杆支持 **摇镜与俯仰微调**（可与陀螺仪叠加）。
 
 ---
 
