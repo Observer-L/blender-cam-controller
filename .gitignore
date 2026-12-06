@@ -1,0 +1,11 @@
+# Local self-signed HTTPS certificates & keys (auto-generated at runtime)
+certs/
+*.pem
+*.key
+
+# Blender backups & OS junk
+*.blend1
+*.blend2
+__pycache__/
+*.pyc
+.DS_Store
